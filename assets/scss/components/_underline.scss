@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+@use '../abstracts' as *;
+
+.c-underline{
+    background-image: linear-gradient(transparent 70%, $acapulco-300 70%);
+    border-radius: vw(2);
+    padding: 0 vw(1);
+}

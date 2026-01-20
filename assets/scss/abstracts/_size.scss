@@ -1,0 +1,23 @@
+@charset "utf-8";
+
+/* size */
+/* ============================================ */
+@function vw($design-px) {
+  $min-screen: 390;
+  $max-screen: 580;
+
+  // 580px時のサイズ（スケール後の最大値）
+  $max-value: $design-px * ($max-screen / $min-screen);
+
+  // 傾き計算 (vwに変換するため)
+  $slope: ($max-value - $design-px) / ($max-screen - $min-screen) * 100;
+
+  // y-intercept計算（y = mx + b → b = y - mx）
+  $intercept: $design-px - ($slope / 100) * $min-screen;
+
+  // clampの順序が逆転しないように min/max を動的セット
+  $min: if($design-px < $max-value, $design-px, $max-value);
+  $max: if($design-px > $max-value, $design-px, $max-value);
+
+  @return clamp(#{$min}px, #{$slope}vw + #{$intercept}px, #{$max}px);
+}

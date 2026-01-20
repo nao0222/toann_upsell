@@ -1,0 +1,49 @@
+@charset "utf-8";
+
+@use '../abstracts' as *;
+@use '../components' as *;
+
+/* l-header */
+/* ============================================ */
+.l-header{
+    background: url(../img/fv.webp) no-repeat center top;
+    background-size: 100% auto;
+    &__inner{
+        padding: 0 vw(4);
+    }
+    &__block{
+        text-align: center;
+        margin-left: auto;
+        padding-top: vw(32);
+        padding-bottom: vw(25);
+        width: vw(207);
+    }
+    &__txt{
+        span{
+            background: #000;
+            color: #fff;
+            font-size: vw(12);
+            font-weight: 300;
+            padding: vw(3) vw(8);
+            line-height: 1;
+        }
+    }
+    &__logo{
+        line-height: 1;
+        img{
+            width: vw(207);
+        }
+        span{
+            display: block;
+            font-size: vw(12);
+            font-weight: 500;
+            margin-top: vw(-2);
+        }
+    }
+    &__img{
+        margin-top: vw(12);
+        img{
+            width: vw(140);
+        }
+    }
+} //l-header

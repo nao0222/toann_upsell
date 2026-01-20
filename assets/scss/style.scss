@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+// base
+@use "base/reset";
+@use "base/base";
+
+// Vendors
+@use 'abstracts' as *;
+
+// Components
+@use 'components' as *;
+
+// Javascript
+@use "javascript/aos";
+
+// Layout
+@use "layout/wrap";
+@use "layout/header";
+@use "layout/footer";
+
+// Pages
+@use "pages/home";

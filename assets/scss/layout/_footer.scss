@@ -1,0 +1,20 @@
+@charset "utf-8";
+
+@use '../abstracts' as *;
+@use '../components' as *;
+
+/* l-footer */
+/* ============================================ */
+.l-footer{
+    padding: vw(90) vw(24) vw(180);
+    &__list{
+        display: grid;
+        gap: vw(12);
+        font-size: vw(14);
+    }
+    &__copy{
+        font-size: vw(14);
+        text-align: center;
+        margin-top: vw(60);
+    }
+} //l-footer

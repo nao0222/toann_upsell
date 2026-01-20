@@ -1,0 +1,25 @@
+@charset "utf-8";
+
+/* サイト全体の基本設定 */
+/* ============================================ */
+html{
+    font-size: 62.5%;
+}
+body {
+    color: #404040;
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 300;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    background: #fff;
+    font-feature-settings : "palt";
+    letter-spacing: 0.05em;
+}
+
+a {
+    transition: .5s;
+}
+
+img{
+    max-width: 100%;
+}
